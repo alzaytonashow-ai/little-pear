@@ -5,6 +5,7 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   server: {
+    allowedHosts: ['sb-h3znwmu83ey.vercel.run'],
     port: 5173,
     proxy: {
       '/api': {
